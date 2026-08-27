@@ -81,7 +81,7 @@ TECH STACK
 --------------------------------------------------------------
 FastAPI + Pydantic | SQLAlchemy + SQLite (PostgreSQL-ready)
 ChromaDB (embedded vector DB) | all-MiniLM-L6-v2 local embeddings
-Groq (llama-3.3-70b-versatile) for agent inference
+Groq (openai/gpt-oss-120b) for agent inference
 pypdf for PDF extraction | React frontend (separate branch)
 
 HOW TO RUN

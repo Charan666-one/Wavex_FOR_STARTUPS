@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     OPENAI_API_KEY: Optional[str] = Field(default=None, description="OpenAI API key")
     GEMINI_API_KEY: Optional[str] = Field(default=None, description="Gemini API key")
     GROQ_API_KEY: Optional[str] = Field(default=None, description="Groq API key (LLM inference)")
-    GROQ_MODEL: str = Field(default="llama-3.3-70b-versatile", description="Groq model for agents")
+    GROQ_MODEL: str = Field(default="openai/gpt-oss-120b", description="Groq model for agents")
     API_KEY: Optional[str] = Field(
         default=None,
         description="If set, all data endpoints require the X-API-Key header (database firewall)",
